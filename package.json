@@ -1,0 +1,9 @@
+{
+  "name": "zoho-stripe-middleware",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "stripe": "^14.25.0"
+  }
+}
